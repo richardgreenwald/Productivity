@@ -1,0 +1,627 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10001 /* JeevesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001; };
+		A10002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10002; };
+		A10003 /* UnifiedTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10003; };
+		A10004 /* AppleRemindersService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10004; };
+		A10005 /* MicrosoftToDoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10005; };
+		A10006 /* TaskStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10006; };
+		A10007 /* SyncEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10007; };
+		A10008 /* ICSExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10008; };
+		A10009 /* CalendarServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10009; };
+		A10010 /* TaskRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10010; };
+		A10011 /* TaskDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10011; };
+		A10012 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10012; };
+		A10013 /* QuickAddView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10013; };
+		A10014 /* TaskListScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10014; };
+		A10015 /* ProjectScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10015; };
+		A10016 /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10016; };
+		A10017 /* Color+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10017; };
+		A10018 /* Date+Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10018; };
+		A10019 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10019; };
+		A20001 /* JeevesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001; };
+		A20002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10002; };
+		A20003 /* UnifiedTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10003; };
+		A20004 /* AppleRemindersService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10004; };
+		A20005 /* MicrosoftToDoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10005; };
+		A20006 /* TaskStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10006; };
+		A20007 /* SyncEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10007; };
+		A20008 /* ICSExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10008; };
+		A20009 /* CalendarServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10009; };
+		A20010 /* TaskRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10010; };
+		A20011 /* TaskDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10011; };
+		A20012 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10012; };
+		A20013 /* QuickAddView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10013; };
+		A20014 /* TaskListScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10014; };
+		A20015 /* ProjectScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10015; };
+		A20016 /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10016; };
+		A20017 /* Color+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10017; };
+		A20018 /* Date+Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10018; };
+		A20019 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10019; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10001 /* JeevesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JeevesApp.swift; sourceTree = "<group>"; };
+		B10002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B10003 /* UnifiedTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnifiedTask.swift; sourceTree = "<group>"; };
+		B10004 /* AppleRemindersService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleRemindersService.swift; sourceTree = "<group>"; };
+		B10005 /* MicrosoftToDoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrosoftToDoService.swift; sourceTree = "<group>"; };
+		B10006 /* TaskStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskStore.swift; sourceTree = "<group>"; };
+		B10007 /* SyncEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncEngine.swift; sourceTree = "<group>"; };
+		B10008 /* ICSExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ICSExporter.swift; sourceTree = "<group>"; };
+		B10009 /* CalendarServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarServer.swift; sourceTree = "<group>"; };
+		B10010 /* TaskRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskRowView.swift; sourceTree = "<group>"; };
+		B10011 /* TaskDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDetailView.swift; sourceTree = "<group>"; };
+		B10012 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		B10013 /* QuickAddView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickAddView.swift; sourceTree = "<group>"; };
+		B10014 /* TaskListScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListScreen.swift; sourceTree = "<group>"; };
+		B10015 /* ProjectScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectScreen.swift; sourceTree = "<group>"; };
+		B10016 /* SettingsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsScreen.swift; sourceTree = "<group>"; };
+		B10017 /* Color+Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Theme.swift"; sourceTree = "<group>"; };
+		B10018 /* Date+Helpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Helpers.swift"; sourceTree = "<group>"; };
+		B10019 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B20001 /* Jeeves-macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Jeeves-macOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B20002 /* Jeeves-iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Jeeves-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B30001 /* Jeeves.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Jeeves.entitlements; sourceTree = "<group>"; };
+		B30002 /* Jeeves.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Jeeves.entitlements; sourceTree = "<group>"; };
+		B30003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B30004 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10001 /* Frameworks (macOS) */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F10002 /* Frameworks (iOS) */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G10001 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				G10002 /* Shared */,
+				G10010 /* macOS */,
+				G10011 /* iOS */,
+				G10012 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10002 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B10001 /* JeevesApp.swift */,
+				G10003 /* Models */,
+				G10004 /* Services */,
+				G10005 /* Views */,
+				G10006 /* CalendarExport */,
+				G10007 /* Extensions */,
+				B10019 /* Assets.xcassets */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		G10003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10003 /* UnifiedTask.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G10004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B10004 /* AppleRemindersService.swift */,
+				B10005 /* MicrosoftToDoService.swift */,
+				B10006 /* TaskStore.swift */,
+				B10007 /* SyncEngine.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G10005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B10002 /* ContentView.swift */,
+				G10008 /* Components */,
+				G10009 /* Screens */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		G10006 /* CalendarExport */ = {
+			isa = PBXGroup;
+			children = (
+				B10008 /* ICSExporter.swift */,
+				B10009 /* CalendarServer.swift */,
+			);
+			path = CalendarExport;
+			sourceTree = "<group>";
+		};
+		G10007 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				B10017 /* Color+Theme.swift */,
+				B10018 /* Date+Helpers.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		G10008 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B10010 /* TaskRowView.swift */,
+				B10011 /* TaskDetailView.swift */,
+				B10012 /* SidebarView.swift */,
+				B10013 /* QuickAddView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		G10009 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				B10014 /* TaskListScreen.swift */,
+				B10015 /* ProjectScreen.swift */,
+				B10016 /* SettingsScreen.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		G10010 /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				B30001 /* Jeeves.entitlements */,
+				B30003 /* Info.plist */,
+			);
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		G10011 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				B30002 /* Jeeves.entitlements */,
+				B30004 /* Info.plist */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		G10012 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B20001 /* Jeeves-macOS.app */,
+				B20002 /* Jeeves-iOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10001 /* Jeeves (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C30001;
+			buildPhases = (
+				S10001 /* Sources (macOS) */,
+				F10001 /* Frameworks (macOS) */,
+				R10001 /* Resources (macOS) */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Jeeves (macOS)";
+			productName = Jeeves;
+			productReference = B20001;
+			productType = "com.apple.product-type.application";
+		};
+		T10002 /* Jeeves (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C30002;
+			buildPhases = (
+				S10002 /* Sources (iOS) */,
+				F10002 /* Frameworks (iOS) */,
+				R10002 /* Resources (iOS) */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Jeeves (iOS)";
+			productName = Jeeves;
+			productReference = B20002;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P10001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					T10001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					T10002 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = C30003;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G10001;
+			productRefGroup = G10012;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T10001 /* Jeeves (macOS) */,
+				T10002 /* Jeeves (iOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10001 /* Resources (macOS) */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10019 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		R10002 /* Resources (iOS) */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20019 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10001 /* Sources (macOS) */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10001 /* JeevesApp.swift in Sources */,
+				A10002 /* ContentView.swift in Sources */,
+				A10003 /* UnifiedTask.swift in Sources */,
+				A10004 /* AppleRemindersService.swift in Sources */,
+				A10005 /* MicrosoftToDoService.swift in Sources */,
+				A10006 /* TaskStore.swift in Sources */,
+				A10007 /* SyncEngine.swift in Sources */,
+				A10008 /* ICSExporter.swift in Sources */,
+				A10009 /* CalendarServer.swift in Sources */,
+				A10010 /* TaskRowView.swift in Sources */,
+				A10011 /* TaskDetailView.swift in Sources */,
+				A10012 /* SidebarView.swift in Sources */,
+				A10013 /* QuickAddView.swift in Sources */,
+				A10014 /* TaskListScreen.swift in Sources */,
+				A10015 /* ProjectScreen.swift in Sources */,
+				A10016 /* SettingsScreen.swift in Sources */,
+				A10017 /* Color+Theme.swift in Sources */,
+				A10018 /* Date+Helpers.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S10002 /* Sources (iOS) */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20001 /* JeevesApp.swift in Sources */,
+				A20002 /* ContentView.swift in Sources */,
+				A20003 /* UnifiedTask.swift in Sources */,
+				A20004 /* AppleRemindersService.swift in Sources */,
+				A20005 /* MicrosoftToDoService.swift in Sources */,
+				A20006 /* TaskStore.swift in Sources */,
+				A20007 /* SyncEngine.swift in Sources */,
+				A20008 /* ICSExporter.swift in Sources */,
+				A20009 /* CalendarServer.swift in Sources */,
+				A20010 /* TaskRowView.swift in Sources */,
+				A20011 /* TaskDetailView.swift in Sources */,
+				A20012 /* SidebarView.swift in Sources */,
+				A20013 /* QuickAddView.swift in Sources */,
+				A20014 /* TaskListScreen.swift in Sources */,
+				A20015 /* ProjectScreen.swift in Sources */,
+				A20016 /* SettingsScreen.swift in Sources */,
+				A20017 /* Color+Theme.swift in Sources */,
+				A20018 /* Date+Helpers.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C10001 /* Debug (Project) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C10002 /* Release (Project) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		C20001 /* Debug (macOS) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = macOS/Jeeves.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = macOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Jeeves;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jeeves.app;
+				PRODUCT_NAME = Jeeves;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C20002 /* Release (macOS) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = macOS/Jeeves.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = macOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Jeeves;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jeeves.app;
+				PRODUCT_NAME = Jeeves;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C20003 /* Debug (iOS) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = iOS/Jeeves.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Jeeves;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jeeves.app;
+				PRODUCT_NAME = Jeeves;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C20004 /* Release (iOS) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = iOS/Jeeves.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Jeeves;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jeeves.app;
+				PRODUCT_NAME = Jeeves;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C30001 /* macOS config list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C20001 /* Debug (macOS) */,
+				C20002 /* Release (macOS) */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C30002 /* iOS config list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C20003 /* Debug (iOS) */,
+				C20004 /* Release (iOS) */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C30003 /* Project config list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C10001 /* Debug (Project) */,
+				C10002 /* Release (Project) */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = P10001 /* Project object */;
+}
