@@ -270,6 +270,7 @@ enum SidebarItem: Hashable {
     case someday
     case logbook
     case trash
+    case newsFeed
     case project(UUID)
     case area(UUID)
     case tag(String)
@@ -283,6 +284,7 @@ enum SidebarItem: Hashable {
         case .someday: return "Someday"
         case .logbook: return "Logbook"
         case .trash: return "Trash"
+        case .newsFeed: return "Topic Feed"
         case .project: return ""
         case .area: return ""
         case .tag(let name): return name
@@ -298,6 +300,7 @@ enum SidebarItem: Hashable {
         case .someday: return "archivebox"
         case .logbook: return "book.closed"
         case .trash: return "trash"
+        case .newsFeed: return "newspaper"
         case .project: return "folder"
         case .area: return "square.stack.3d.up"
         case .tag: return "tag"
@@ -313,6 +316,7 @@ enum SidebarItem: Hashable {
         case .someday: return "mint"
         case .logbook: return "green"
         case .trash: return "gray"
+        case .newsFeed: return "indigo"
         case .project: return "blue"
         case .area: return "purple"
         case .tag: return "orange"

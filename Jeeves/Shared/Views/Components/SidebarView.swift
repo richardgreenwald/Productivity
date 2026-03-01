@@ -3,6 +3,7 @@ import SwiftUI
 /// Things 3-style sidebar with smart lists, areas, and projects.
 struct SidebarView: View {
     @ObservedObject var store: TaskStore
+    @ObservedObject var newsStore: NewsFeedStore
     @Binding var selectedItem: SidebarItem?
     let onAddProject: () -> Void
     let onAddArea: () -> Void
@@ -16,6 +17,11 @@ struct SidebarView: View {
                 sidebarRow(.upcoming, count: store.upcomingTasks.count)
                 sidebarRow(.anytime, count: store.anytimeTasks.count)
                 sidebarRow(.someday, count: store.somedayTasks.count)
+            }
+
+            // MARK: - News Feed
+            Section {
+                sidebarRow(.newsFeed, count: newsStore.unviewedFeedCount)
             }
 
             // MARK: - Archive

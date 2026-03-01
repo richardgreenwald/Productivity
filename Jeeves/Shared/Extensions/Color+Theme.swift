@@ -15,6 +15,7 @@ extension Color {
     static let sidebarSomeday = Color(red: 0.60, green: 0.85, blue: 0.75)
     static let sidebarLogbook = Color(red: 0.35, green: 0.72, blue: 0.35)
     static let sidebarTrash = Color(red: 0.60, green: 0.60, blue: 0.60)
+    static let sidebarNewsFeed = Color(red: 0.35, green: 0.35, blue: 0.80)
 
     // Task priority colors
     static let priorityHigh = Color(red: 0.90, green: 0.30, blue: 0.30)
@@ -44,6 +45,7 @@ extension Color {
         case .someday: return .sidebarSomeday
         case .logbook: return .sidebarLogbook
         case .trash: return .sidebarTrash
+        case .newsFeed: return .sidebarNewsFeed
         case .project: return .jeevesBlue
         case .area: return .purple
         case .tag: return .orange

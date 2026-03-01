@@ -6,6 +6,8 @@ struct ContentView: View {
     @StateObject private var appleService = AppleRemindersService()
     @StateObject private var microsoftService = MicrosoftToDoService()
     @StateObject private var calendarServer = CalendarServer()
+    @StateObject private var newsStore = NewsFeedStore()
+    @StateObject private var feedScheduler = FeedScheduler()
 
     @State private var syncEngine: SyncEngine?
 
@@ -32,6 +34,9 @@ struct ContentView: View {
             syncEngine = engine
             engine.startAutoSync()
             Task { await engine.syncAll() }
+
+            // Start the news feed scheduler
+            feedScheduler.start(store: newsStore)
         }
         .sheet(isPresented: $showingSettings) {
             settingsSheet
@@ -65,6 +70,7 @@ struct ContentView: View {
         VStack(spacing: 0) {
             SidebarView(
                 store: store,
+                newsStore: newsStore,
                 selectedItem: $selectedSidebarItem,
                 onAddProject: { showingNewProject = true },
                 onAddArea: { showingNewArea = true }
@@ -116,6 +122,8 @@ struct ContentView: View {
         if let item = selectedSidebarItem {
             if !searchText.isEmpty {
                 searchResultsView
+            } else if case .newsFeed = item {
+                NewsFeedScreen(newsStore: newsStore, scheduler: feedScheduler)
             } else if case .project(let id) = item {
                 ProjectScreen(store: store, projectID: id, selectedTask: $selectedTask)
             } else {

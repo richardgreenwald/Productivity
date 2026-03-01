@@ -23,10 +23,16 @@ let package = Package(
             exclude: ["Assets.xcassets"],
             sources: [
                 "Models/UnifiedTask.swift",
+                "Models/NewsModels.swift",
                 "Services/AppleRemindersService.swift",
                 "Services/MicrosoftToDoService.swift",
                 "Services/TaskStore.swift",
                 "Services/SyncEngine.swift",
+                "Services/RSSFeedParser.swift",
+                "Services/NewsFeedService.swift",
+                "Services/TopicClusteringService.swift",
+                "Services/NewsFeedStore.swift",
+                "Services/FeedScheduler.swift",
                 "CalendarExport/ICSExporter.swift",
                 "CalendarExport/CalendarServer.swift",
                 "Extensions/Color+Theme.swift",
@@ -36,9 +42,11 @@ let package = Package(
                 "Views/Components/TaskDetailView.swift",
                 "Views/Components/SidebarView.swift",
                 "Views/Components/QuickAddView.swift",
+                "Views/Components/TopicClusterView.swift",
                 "Views/Screens/TaskListScreen.swift",
                 "Views/Screens/ProjectScreen.swift",
                 "Views/Screens/SettingsScreen.swift",
+                "Views/Screens/NewsFeedScreen.swift",
                 "JeevesApp.swift"
             ]
         )
