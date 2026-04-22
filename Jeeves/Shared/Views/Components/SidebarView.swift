@@ -3,6 +3,7 @@ import SwiftUI
 /// Things 3-style sidebar with smart lists, areas, and projects.
 struct SidebarView: View {
     @ObservedObject var store: TaskStore
+    @ObservedObject var pitchStore: PitchStore
     @Binding var selectedItem: SidebarItem?
     let onAddProject: () -> Void
     let onAddArea: () -> Void
@@ -22,6 +23,11 @@ struct SidebarView: View {
             Section {
                 sidebarRow(.logbook, count: store.logbookTasks.count)
                 sidebarRow(.trash, count: store.trashedTasks.count)
+            }
+
+            // MARK: - Writing
+            Section(header: Text("WRITING").font(.system(size: 10, weight: .semibold)).foregroundColor(.textTertiary)) {
+                sidebarRow(.assignmentDesk, count: pitchStore.unreadCount)
             }
 
             // MARK: - Areas & Projects

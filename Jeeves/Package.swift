@@ -39,6 +39,21 @@ let package = Package(
                 "Views/Screens/TaskListScreen.swift",
                 "Views/Screens/ProjectScreen.swift",
                 "Views/Screens/SettingsScreen.swift",
+                "AssignmentDesk/Models/Pitch.swift",
+                "AssignmentDesk/Models/PitchSet.swift",
+                "AssignmentDesk/Models/Beat.swift",
+                "AssignmentDesk/Models/AssignmentDeskSettings.swift",
+                "AssignmentDesk/Services/AssignmentDeskPrompt.swift",
+                "AssignmentDesk/Services/KeychainService.swift",
+                "AssignmentDesk/Services/PitchStore.swift",
+                "AssignmentDesk/Services/ClaudeClient.swift",
+                "AssignmentDesk/Services/AssignmentDeskScheduler.swift",
+                "AssignmentDesk/Services/AssignmentDeskNotifier.swift",
+                "AssignmentDesk/Services/AssignmentDeskCoordinator.swift",
+                "AssignmentDesk/Views/AssignmentDeskScreen.swift",
+                "AssignmentDesk/Views/PitchCardView.swift",
+                "AssignmentDesk/Views/AssignmentDeskSettingsSheet.swift",
+                "AssignmentDesk/Views/AssignmentDeskOnboardingView.swift",
                 "JeevesApp.swift"
             ]
         )

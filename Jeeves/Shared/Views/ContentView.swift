@@ -6,6 +6,7 @@ struct ContentView: View {
     @StateObject private var appleService = AppleRemindersService()
     @StateObject private var microsoftService = MicrosoftToDoService()
     @StateObject private var calendarServer = CalendarServer()
+    @StateObject private var assignmentDesk = AssignmentDeskCoordinator()
 
     @State private var syncEngine: SyncEngine?
 
@@ -32,6 +33,8 @@ struct ContentView: View {
             syncEngine = engine
             engine.startAutoSync()
             Task { await engine.syncAll() }
+            assignmentDesk.startSchedulerIfReady()
+            Task { await AssignmentDeskNotifier.requestPermissionIfNeeded() }
         }
         .sheet(isPresented: $showingSettings) {
             settingsSheet
@@ -65,6 +68,7 @@ struct ContentView: View {
         VStack(spacing: 0) {
             SidebarView(
                 store: store,
+                pitchStore: assignmentDesk.store,
                 selectedItem: $selectedSidebarItem,
                 onAddProject: { showingNewProject = true },
                 onAddArea: { showingNewArea = true }
@@ -118,6 +122,8 @@ struct ContentView: View {
                 searchResultsView
             } else if case .project(let id) = item {
                 ProjectScreen(store: store, projectID: id, selectedTask: $selectedTask)
+            } else if case .assignmentDesk = item {
+                AssignmentDeskScreen(coordinator: assignmentDesk)
             } else {
                 TaskListScreen(store: store, item: item, selectedTask: $selectedTask)
             }
@@ -137,7 +143,9 @@ struct ContentView: View {
 
     @ViewBuilder
     private var detailView: some View {
-        if let selected = selectedTask,
+        if case .assignmentDesk = selectedSidebarItem {
+            Color.surfaceBackground
+        } else if let selected = selectedTask,
            let index = store.tasks.firstIndex(where: { $0.id == selected.id }) {
             TaskDetailView(
                 task: $store.tasks[index],
